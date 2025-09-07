@@ -1,0 +1,14 @@
+<h2>Paylaşılan Tüm Dosyalar</h2>
+<div class="card">
+  <table>
+    <tr><th>Dosya</th><th>Sahibi</th><th>Boyut (KB)</th><th>İndir</th></tr>
+    <% files.forEach(f => { %>
+      <tr>
+        <td><%= f.original %></td>
+        <td><%= f.owner %></td>
+        <td><%= (f.size/1024).toFixed(1) %></td>
+        <td><a href="/download/<%= f.owner %>/<%= f.stored %>">⭳</a></td>
+      </tr>
+    <% }) %>
+  </table>
+</div>

@@ -1,0 +1,60 @@
+Ad Soyad: Ali Ammar Mohammed RAJEEB 
+Öğrenci Numarası: 220206901
+ 
+
+merhaba 
+1. Varlık (Entity)
+Varlık, bir veritabanında saklanabilen ve belirli bir özelliğe sahip olan nesne, kişi, yer veya kavramdır. Varlıklar genellikle tablolar olarak temsil edilir.  
+Örnek: Bir üniversite veritabanında "Öğrenci" bir varlıktır.
+
+2. Öznitelik (Attribute)
+Öznitelik, bir varlığın sahip olduğu belirli özelliklerdir. Her varlık, birden fazla özniteliğe sahip olabilir.  
+Örnek: "Öğrenci" varlığının "Adı", "Soyadı" ve "Öğrenci Numarası" özniteliklerdir.
+
+3. Öznitelik Değeri (Attribute Value)
+Öznitelik değeri, belirli bir varlığa ait özniteliklerin aldığı değerlerdir.  
+Örnek: 
+- Varlık: Öğrenci  
+- Öznitelik: Adı  
+- Öznitelik Değeri: Ali
+
+4. İlişki Örneği (Relationship Instance)
+İlişki örneği, farklı varlıklar arasındaki bağlantıyı gösteren bir ilişkidir.  
+Örnek:
+- "Öğrenci" ve "Ders" varlıkları arasında bir "Kayıt Olur" ilişkisi olabilir.  
+- Ali adlı öğrencinin "Veritabanı Sistemleri" dersine kayıt olması bir ilişki örneğidir.
+
+5. Doğal Öznitelik (Natural Attribute)fdsfsfsdfds
+Doğal öznitelik, bir varlığın kendiliğinden sahip olduğu, doğal olarak onu tanımlayan bir özelliktir. Genellikle dış dünyada tanımlıdır ve değişmez.  
+Örnek:
+- TC Kimlik Numarası  
+- Öğrenci Numarası  
+
+6. Çok Değerli Öznitelik (Multivalued Attribute)
+Bir varlığın aynı anda birden fazla değere sahip olabilen özniteliğidir.  
+Örnek:
+- Bir öğrencinin "Telefon Numarası" özniteliği birden fazla değer içerebilir (Ev telefonu ve cep telefonu).
+
+7. Türetilmiş Öznitelik (Derived Attribute)
+Başka özniteliklerden hesaplanarak elde edilen özniteliktir.  
+Örnek:  
+- "Doğum Tarihi" özniteliğinden "Yaş" özniteliği türetilebilir. (Yaş = Günümüz yılı - Doğum yılı)
+
+8. Karmaşık Öznitelik (Composite Attribute)
+Birden fazla bileşenden oluşan özniteliktir.  
+Örnek: 
+- "Adres" bir karmaşık özniteliktir, çünkü "Sokak", "Şehir", "Posta Kodu" gibi bileşenlere ayrılabilir.
+
+9. Anahtar Öznitelik (Key Attribute)
+Bir varlığın diğerlerinden farklı olmasını sağlayan benzersiz özniteliktir.  
+Örnek:
+- "Öğrenci Numarası", öğrencileri birbirinden ayıran benzersiz bir anahtar özniteliktir.
+
+10. Değer Ayarı 
+Bir özniteliğin alabileceği tüm olası değerlerin kümesidir.  
+Örnek:
+- "Cinsiyet" özniteliğinin değer ayarı (Erkek, Kadın, Diğer) olabilir.  
+- "Not Ortalaması" özniteliğinin değer ayarı (0.00 – 4.00) aralığında olabilir.
+
+
+

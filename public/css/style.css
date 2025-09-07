@@ -1,0 +1,263 @@
+:root {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #e5e5e5;
+  --muted: #a1a1a1;
+  --primary: #4f46e5;
+  --primary-light: #6366f1;
+  --danger: #ef4444;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-light);
+}
+
+nav {
+  background: #000;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+nav a {
+  font-weight: 500;
+}
+
+nav .right {
+  margin-left: auto;
+}
+
+main {
+  width: 100%;
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  flex: 1;
+}
+
+h1, h2 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  text-align: center;              /* yatay ortalama */
+  vertical-align: middle;         /* dikey ortalama */
+  font-size: 0.9rem;
+}
+textarea.input {
+  font-family: monospace;
+  background: #181818;
+  color: var(--text);
+  border: 1px solid #333;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+input[type="file"].file-input {
+  background: #181818;
+  color: var(--text);
+  padding: 0.5rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+input[type="file"].file-input::file-selector-button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.4rem 1rem;
+  margin-right: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+input[type="file"].file-input::file-selector-button:hover {
+  background: var(--primary-light);
+}
+
+tr:nth-child(even) {
+  background: #181818;
+}
+
+th {
+  background: #222;
+  color: var(--text);
+  font-weight: 600;
+}
+
+button, .btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+button:hover, .btn:hover {
+  background: var(--primary-light);
+}
+
+form.inline {
+  display: inline;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: 0 0 8px rgba(255,255,255,0.05);
+  margin-bottom: 2rem;
+  animation: fadein .3s ease;
+}
+
+.alert {
+  color: var(--danger);
+  margin-top: 1rem;
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes popout {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.95); }
+}
+
+.delete-btn {
+  background: transparent;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+.dropzone {
+  border: 2px dashed var(--primary);
+  background: #1a1a1a;
+  border-radius: var(--radius);
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background .3s ease;
+}
+
+.dropzone.dragover {
+  background: #2a2a2a;
+  border-style: solid;
+}
+
+.dropzone svg {
+  width: 48px;
+  height: 48px;
+  stroke: var(--primary);
+}
+
+#fileInput {
+  display: none;
+}
+.input {
+  background: #181818;
+  border: 1px solid #333;
+  color: var(--text);
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border 0.2s ease;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6); /* arkaplan koyu şeffaf */
+  backdrop-filter: blur(2px);    /* bulanıklık efekti */
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-card {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  animation: fadein 0.2s ease;
+  max-width: 360px;
+  width: 90%;
+}
+.btn-danger {
+  background: var(--danger);
+  border: 1px solid var(--danger);
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+.btn-secondary {
+  background: #2f2f2f;
+  color: #ccc;
+  border: 1px solid #444;
+}
+
+.btn-secondary:hover {
+  background: #3a3a3a;
+  color: white;
+}

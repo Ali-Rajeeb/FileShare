@@ -1,0 +1,49 @@
+<h2>Benim Dosyalarım</h2>
+
+<div class="card">
+  <table>
+    <tr>
+      <th>Dosya</th>
+      <th>Boyut (KB)</th>
+      <th>İndir</th>
+      <th>Güncelle</th>
+      <th>Sil</th>
+    </tr>
+    <% files.forEach(f => { %>
+      <tr>
+        <td><%= f.original %></td>
+        <td><%= (f.size / 1024).toFixed(1) %></td>
+        <td><a href="/download/<%= f.owner %>/<%= f.stored %>">⭳</a></td>
+        <td>
+          <a href="/edit/<%= f.id %>" class="btn btn-secondary">Güncelle</a>
+        </td>
+        <td>
+          <button class="delete-btn" type="button" onclick="confirmDelete('<%= f.id %>')">Sil</button>
+        </td>
+      </tr>
+    <% }) %>
+  </table>
+</div>
+
+<!-- 🔳 MODAL + OVERLAY -->
+<div id="modalOverlay" class="modal-overlay">
+  <div class="modal-card">
+    <p style="margin-bottom:1rem;">Bu dosyayı silmek istediğinize emin misiniz?</p>
+    <form id="deleteForm" method="POST" style="display:flex;gap:1rem">
+      <button class="btn btn-danger" type="submit">Sil</button>
+      <button type="button" onclick="closeModal()" class="btn btn-secondary">Vazgeç</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function confirmDelete(id) {
+    const form = document.getElementById('deleteForm');
+    form.action = '/delete/' + id;
+    document.getElementById('modalOverlay').style.display = 'flex';
+  }
+
+  function closeModal() {
+    document.getElementById('modalOverlay').style.display = 'none';
+  }
+</script>

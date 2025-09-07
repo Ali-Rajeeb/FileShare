@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>SimpleShare</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/">Tüm Dosyalar</a>
+    <% if(user){ %>
+      <a href="/upload">Yükle</a>
+      <a href="/my-files">Benim Dosyalarım</a>
+      <a href="/logout" class="right">Çıkış (<%= user %>)</a>
+    <% } else { %>
+      <a href="/login" class="right">Giriş</a>
+      <a href="/register">Kayıt</a>
+    <% } %>
+  </nav>
+
+  <main><%- body %></main>
+
+  <% if(typeof includeUploadJS !== 'undefined'){ %>
+    <script src="/js/upload.js" defer></script>
+  <% } %>
+</body>
+</html>

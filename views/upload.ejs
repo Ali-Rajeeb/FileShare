@@ -1,0 +1,16 @@
+<h2>Dosya Yükle</h2>
+
+<div class="card">
+  <form method="POST" enctype="multipart/form-data">
+    <div class="dropzone">
+      <svg fill="none" stroke-width="1.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4.5 12.75v6.75a.75.75 0 0 0 .75.75h13.5a.75.75 0 0 0 .75-.75v-6.75M12 15V3.75m0 0L8.25 7.5M12 3.75l3.75 3.75"/>
+      </svg>
+      <span>Dosyayı buraya bırakın veya tıklayın…</span>
+      <input id="fileInput" type="file" name="file" required>
+    </div>
+    <button style="margin-top:1rem">Yükle</button>
+    <% if(msg){ %><p class="alert"><%= msg %></p><% } %>
+  </form>
+</div>

@@ -1,0 +1,28 @@
+<h2>Dosyayı Güncelle</h2>
+
+<div class="card">
+  <form method="POST" action="/update/<%= file.id %>" enctype="multipart/form-data" style="display:flex;flex-direction:column;gap:1rem">
+
+    <label>Yeni Dosya Adı:</label>
+    <input class="input" name="filename" value="<%= file.original.replace(/\.[^/.]+$/, '') %>" required>
+
+    <label>Yeni Dosya Yükle (zorunlu değil):</label>
+    <input type="file" name="file" class="input file-input" accept="*/*">
+
+    <% if (editable) { %>
+      <label>İçeriği Düzenle:</label>
+      <textarea class="input" name="content" rows="15" style="resize:vertical"><%= content %></textarea>
+    <% } else { %>
+      <p style="color:var(--muted);background:#2a2a2a;padding:1rem;border-radius:8px">
+        Bu dosya düzenlenemez. Yalnızca ismini değiştirebilir veya yeni dosya yükleyebilirsiniz.
+      </p>
+    <% } %>
+
+    <div style="display:flex; gap:1rem; justify-content:flex-end; margin-top:1rem;">
+      <button type="submit" class="btn">💾 Kaydet</button>
+      <a href="/my-files" class="btn btn-secondary">Vazgeç</a>
+    </div>
+
+    <% if(msg){ %><p class="alert"><%= msg %></p><% } %>
+  </form>
+</div>

@@ -1,0 +1,11 @@
+<meta charset="UTF-8">
+<h2>Giriş Yap</h2>
+
+<div class="card" style="max-width:400px;margin:auto;">
+  <form method="POST" style="display:flex;flex-direction:column;gap:1rem">
+    <input name="username" placeholder="Kullanıcı Adı" class="input" required>
+    <input type="password" name="password" placeholder="Şifre" class="input" required>
+    <button>Giriş</button>
+    <% if(msg){ %><p class="alert"><%= msg %></p><% } %>
+  </form>
+</div>
