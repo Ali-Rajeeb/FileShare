@@ -1,11 +1,11 @@
-# FileShare 📂
+# FileShare 
 
 FileShare, kullanıcıların dosya yükleyip paylaşabileceği basit bir **Node.js + Express** tabanlı web uygulamasıdır.  
 Görsel arayüz için **EJS** şablon motoru kullanılmaktadır.  
 
 ---
 
-## 🚀 Özellikler
+##  Özellikler
 - Kullanıcı kayıt ve giriş sistemi
 - Dosya yükleme ve indirme
 - JSON dosyaları üzerinden basit veri kaydı (`users.json`, `files.json`)
@@ -14,7 +14,7 @@ Görsel arayüz için **EJS** şablon motoru kullanılmaktadır.
 
 ---
 
-## 📂 Proje Yapısı
+##  Proje Yapısı
 
 data/ -> Kullanıcı ve dosya bilgileri (JSON)
 node_modules/ -> Proje bağımlılıkları
@@ -29,7 +29,7 @@ server.js -> Uygulamanın giriş noktası
 
 ---
 
-## 🔧 Kurulum
+##  Kurulum
 1. Repoyu klonla:
    ```bash
    git clone https://github.com/Ali-Rajeeb/FileShare.git
